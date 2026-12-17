@@ -9,9 +9,11 @@ on:
       # - 'Dockerfile.api'
       # - 'docker-entrypoint.sh'
       # - '.github/workflows/deploy-api.yml'
-env:
+
+  env:
   AWS_REGION: ap-southeast-2
-  ECR_REPOSITORY: the-swagger-api
+  ECR_REPOSITORY: umar-repository
+  IMAGE_TAG: swagger-api
   ECS_CLUSTER: the-swagger-cluster
   ECS_SERVICE: the-swagger-api-service
   CONTAINER_NAME: the-swagger-api
