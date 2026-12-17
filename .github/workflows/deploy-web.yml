@@ -74,3 +74,4 @@ jobs:
           echo "Image: ${{ steps.build-image.outputs.image }}"
           echo "Cluster: ${{ env.ECS_CLUSTER }}"
           echo "Service: ${{ env.ECS_SERVICE }}"
+
